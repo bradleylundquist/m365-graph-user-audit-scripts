@@ -1,0 +1,14 @@
+# PowerShell output files (don't commit real exports)
+*.csv
+!sample-output/*.csv
+
+# Credential or session files
+*.xml
+*.json
+
+# VS Code settings
+.vscode/
+
+# Ignore logs and temp files
+*.log
+*.tmp
