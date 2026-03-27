@@ -1,0 +1,4 @@
+DisplayName,UserPrincipalName,MethodCount,MethodsFound,MethodStatus,MfaCapable
+Admin User,admin.user@tenantlab.onmicrosoft.com,2,"passwordAuthenticationMethod, softwareOathAuthenticationMethod",Has MFA-Capable Method,Yes
+Test User1,test.user1@tenantlab.onmicrosoft.com,2,"passwordAuthenticationMethod, softwareOathAuthenticationMethod",Has MFA-Capable Method,Yes
+Test User2,test.user2@tenantlab.onmicrosoft.com,1,passwordAuthenticationMethod,Password Only,No
